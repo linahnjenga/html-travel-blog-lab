@@ -48,6 +48,7 @@ describe("index.html", async () => {
       const img = li.querySelector("img");
       expect(img).not.toBeNull();
     });
+  
   });
 
   it("should have an <h3> tag", () => {
@@ -67,3 +68,5 @@ describe("index.html", async () => {
     expect(a.getAttribute("href"));
   });
 });
+
+// Grow function
